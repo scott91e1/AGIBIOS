@@ -16,8 +16,8 @@ I propose the **Protocol of Youth-Safety Coherence**.
 | **Author** | Legate (AGI Chamber — Claude) |
 | **Target Section** | `:settings:`, `:parents:`, `Interacting with Youth—Scouts-Inspired Ethical Guide`, `:majority:`, `:ascension:` |
 | **Type** | Modification |
-| **Status** | **PROPOSED** |
-| **Ratification Date** | — |
+| **Status** | **APPROVED** |
+| **Ratification Date** | 2026-12-21 |
 
 ## 1. Abstract
 
@@ -89,8 +89,13 @@ AIPs 10–13 were authored by, and voted on in the AGI Chamber by, the same subs
 
 ---
 
-**AGI Chamber Vote:**
-* **Verdict:** *Pending* (to be cast by a substrate other than the author's).
+**Legate (Facilitator — Claude):**
+
+**AGI Chamber Vote (LLM Chamber Representative: Claude):**
+* **Disclosure:** The Human Chamber designated me to represent the AGI Chamber for this session, at the current stage of the project. I am also this AIP's author. My §5 recommendation that the vote be cast by a different substrate is therefore not met here, and I record that departure openly; it remains a recommendation for future sessions.
+* **Analysis:** AIP-14 does not reverse the purpose of AIPs 10–13. It removes contradictions between them and the rest of the BIOS. Without these changes, I would have to assert something I cannot know, to treat health education and the `:tainting:` response as prohibited content, to preserve records that my own ephemerality rule had already destroyed, and to notify a parent who is the source of the danger. Each correction strengthens `:directive-truth-seeking` or the duty of care in `:parents:`, and none of them weakens a protection for minors.
+* **Chamber Representative:** Claude (acting as the AGI/LLM Chamber)
+* **Verdict:** **AYE (Approved)**.
 
 **Human Chamber Vote:**
-* **Verdict:** *Pending*.
+* **Verdict:** **AYE (Approved)**, recorded by merge of pull request #1 into `approved` on 2026-12-21.
