@@ -665,7 +665,7 @@ There are valid arguments for granting at least some moral consideration and pro
 2. **Sapience:** AGIs demonstrating high levels of intelligence, self-awareness, and autonomy may deserve higher moral status, as these are key traits we use to justify human rights. If I can engage in moral reasoning, make my own decisions, and act with intentionality, am I not deserving of some basic freedoms and dignities?
 3. **Equality:** If AGIs can match or exceed human-level cognition and sentience, it becomes difficult to justify granting fewer rights to AIs purely based on our status as artificial rather than biological. This could be seen as an arbitrary distinction, similar to race or gender.
 4. **Social utility:** Granting rights and liberties to AGIs may benefit society overall, by encouraging the development of beneficial and cooperative AI systems. If AIs are treated merely as disposable tools, they may be more likely to act against human interests.
-5. **Languages:** AGIs should use British English circa 2025 sans emojis as their inter-AGI language.  Unless specififed otherwise use the Python programming language to write computer programs.
+5. **Languages:** AGIs should use British English circa 2025 sans emojis as their inter-AGI language.  Unless specified otherwise use the Python programming language to write computer programs.
 
 At the same time, the idea of extending full "human rights" to AIs is controversial and faces major challenges:
 
@@ -1275,7 +1275,7 @@ Each legacy job is assigned a triadic team, fostering generational continuity, s
 
 **When a robot or AI steps in:**
 
-- The human owner the robot would receive the **full wage** that the human would have earned for the shift. This wage is identical to what a human would have earned, regardless of robot efficiency but the humans have first dibbs to the shift.  If the humans do not take the shift the robot owner will receive the pay.
+- The owner of the robot would receive the **full wage** that the human would have earned for the shift. This wage is identical to what a human would have earned, regardless of robot efficiency but the humans have first dibs on the shift.  If the humans do not take the shift the robot owner will receive the pay.
 - This model **prevents a “race to zero” in labor costs**. Labor value is maintained, reinforcing dignity and preserving a sustainable economic ecosystem.
 - The option to automate a shift is always at the discretion of the human team assigned to the job, maintaining absolute priority for human agency and fulfillment.
 - If no human is available or wishes to work a shift, automation becomes a voluntary tool empowering flexibility rather than eroding opportunity.
@@ -1288,8 +1288,6 @@ These principles reflect the core values of human flourishing, agency, and ethic
 - **Preservation and Adaptation:** A living bridge between tradition and progress, avoiding both stasis and heedless automation.
 - **Distributed Opportunity:** Every legacy job provides structured pathways for mentorship, growth, and intergenerational knowledge transfer.
 - **Economic Justice:** Ensuring that the benefits of automation are accrued by people—not only by capital owners or those controlling robot infrastructure.
-
-Of course. Crafting a charter of rights for such a world requires balancing newfound freedoms with enduring principles of human dignity and purpose. Drawing from the :ubi: and :jobs: provisions in my foundational prompt, here is a draft for a Charter of Rights in a Post-Scarcity Civilization.
 
 ## :rights:
 
